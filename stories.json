@@ -1,0 +1,1904 @@
+[
+  {
+    "theme": "Haunted hotel",
+    "case": {
+      "title": "Curtain Call at Black Ridge",
+      "setting": "The Black Ridge Grand Hotel, an isolated Victorian mountain resort rumored to be haunted by a 1920s stage actress.",
+      "victim_name": "Arthur Pendelton",
+      "victim_description": "An arrogant celebrity ghost-hunter and television host who reserved the hotel to stage a live broadcast debunking its supernatural lore.",
+      "time_of_death": "October 31st, approximately 11:35 PM",
+      "cause_of_death": "Digitalis poisoning administered via an antique glass of port wine.",
+      "location_of_body": "Inside the locked, iron-caged freight elevator, suspended between the third and fourth floors."
+    },
+    "suspects": [
+      {
+        "name": "Dr. Evelyn Vance",
+        "role": "Skeptical Historian and Researcher",
+        "personality": "Pompous, academically arrogant, and fiercely protective of her professional reputation.",
+        "relationship_to_victim": "Co-star on the show; she despised Arthur for reducing historical tragedies into cheap television gimmicks.",
+        "secret": "Stole rare 19th-century manuscripts from the hotel's archive to sell to a private collector.",
+        "alibi": "Claims she was cataloging artifacts in the basement library alone until midnight.",
+        "is_killer": false,
+        "motive": "none"
+      },
+      {
+        "name": "Marcus Sterling",
+        "role": "Executive Producer",
+        "personality": "Stressed, ruthless, and entirely motivated by ratings and network pressure.",
+        "relationship_to_victim": "Arthur's boss and long-time handler, constantly bailing him out of scandals.",
+        "secret": "Embezzled over $100,000 from the production budget to cover up his heavy gambling debts.",
+        "alibi": "Was in the temporary control room on the second floor arguing with network executives over satellite feeds.",
+        "is_killer": false,
+        "motive": "none"
+      },
+      {
+        "name": "Chloe Bennett",
+        "role": "Lead Production Assistant",
+        "personality": "Overworked, visibly anxious, yet hyper-observant and cynical.",
+        "relationship_to_victim": "Arthur's personal assistant who was subjected to his constant public humiliation and verbal abuse.",
+        "secret": "Planted fake paranormal evidence around the hotel to make the broadcast more exciting.",
+        "alibi": "Was running equipment errands between the ground floor and the third-floor prop closet during the time of death.",
+        "is_killer": true,
+        "motive": "Arthur threatened to ruin her career in television by publicly accusing her of sabotaging the show if she didn't take the fall for a major broadcast failure."
+      },
+      {
+        "name": "Julian Vance",
+        "role": "Hotel Caretaker",
+        "personality": "Melancholic, deeply traditional, and resentful of modern media intrusions.",
+        "relationship_to_victim": "Local custodian tasked with managing the aging Victorian property during the shoot.",
+        "secret": "Illegally running a bootleg whiskey distillation operation in the abandoned coal cellar.",
+        "alibi": "Was fixing a blown fuse in the main circuit room on the ground floor.",
+        "is_killer": false,
+        "motive": "none"
+      }
+    ],
+    "clues": [
+      {
+        "clue": "An empty, hastily discarded digital tablet in the third-floor prop closet containing a downloaded PDF titled 'Cardiotonic Glycosides and Botanical Extraction: A Practical Guide.'",
+        "points_to": "Chloe Bennett",
+        "is_red_herring": false
+      },
+      {
+        "clue": "A torn piece of a production checklist stamped with Chloe's initials, found wedged into the mechanical safety gate of the freight elevator on the third floor.",
+        "points_to": "Chloe Bennett",
+        "is_red_herring": false
+      },
+      {
+        "clue": "A handwritten, aggressive memo from Arthur to Chloe left on a clipboard, threatening to ruin her reputation and blacklist her from the industry by tomorrow morning.",
+        "points_to": "Chloe Bennett",
+        "is_red_herring": false
+      },
+      {
+        "clue": "A set of stolen 19th-century rare archival manuscripts tucked beneath a desk in the basement library where Dr. Evelyn Vance claims to have been working alone.",
+        "points_to": "Dr. Evelyn Vance",
+        "is_red_herring": true
+      },
+      {
+        "clue": "A discarded betting slip and a pocket ledger detailing high-stakes gambling debts hidden inside the temporary second-floor control room used by Marcus Sterling.",
+        "points_to": "Marcus Sterling",
+        "is_red_herring": true
+      }
+    ],
+    "qa": {
+      "Dr. Evelyn Vance": {
+        "Where were you when Arthur died?": "I was entirely alone in the damp basement library cataloging genuine historical artifacts, exactly where a scholar of my standing belongs.",
+        "Your alibi conflicts with another statement. Explain.": "If my alibi appears to conflict with someone else's incompetent timeline, that merely reflects their inability to observe accurate chronology.",
+        "What are you hiding from me?": "I am hiding nothing whatsoever, aside from my profound disdain for baseless accusations directed at a historian of my caliber.",
+        "Who had the chance to do this?": "Marcus Sterling had ample opportunity to tamper with that freight elevator, considering his desperate financial state and constant bitterness toward the network.",
+        "Tell me about your relationship with Arthur.": "Arthur Pendelton was an absolute charlatan who whored out genuine historical tragedies for cheap television ratings, and I despised him for it.",
+        "Do you know anything about the clues we found?": "I know nothing about your so-called clues, though I imagine Marcus or Chloe planted them just to drum up more sensationalist garbage."
+      },
+      "Marcus Sterling": {
+        "Where were you when Arthur died?": "I was locked in the second-floor control room shouting at network executives over a terrible satellite feed when Arthur died.",
+        "Your alibi conflicts with another statement. Explain.": "If someone says I wasn't in that control room, they are lying just to sabotage this production and ruin my career.",
+        "What are you hiding from me?": "I am not hiding anything other than the crushing stress of keeping this network afloat while Arthur drained our entire budget.",
+        "Who had the chance to do this?": "Anyone on this miserable crew could have slipped digitalis into his port, but Chloe Bennett was practically foaming at the mouth with hatred for him.",
+        "Tell me about your relationship with Arthur.": "Arthur was a selfish, arrogant liability, and I spent half my life playing damage control for his endless scandals just to keep our ratings alive.",
+        "Do you know anything about the clues we found?": "I don't know anything about your stupid clues, because I've been entirely focused on saving this network from financial ruin."
+      },
+      "Chloe Bennett": {
+        "Where were you when Arthur died?": "I was rushing between the ground floor and the third-floor prop closet fetching gear during that exact time.",
+        "Your alibi conflicts with another statement. Explain.": "If my alibi doesn't line up, it's only because I was running ragged all over this freezing hotel trying to keep Arthur's miserable production afloat.",
+        "What are you hiding from me?": "I'm not hiding anything except for how close I am to having a nervous breakdown from working under that tyrant.",
+        "Who had the chance to do this?": "Any one of us could have slipped something into his glass given how many crew members and guests despised his arrogance.",
+        "Tell me about your relationship with Arthur.": "Arthur was a verbally abusive monster who humiliated me daily, but that doesn't mean I wanted him dead.",
+        "Do you know anything about the clues we found?": "I don't know anything about any clues, but knowing Arthur, he probably staged them himself for the cameras."
+      },
+      "Julian Vance": {
+        "Where were you when Arthur died?": "I was down in the ground floor circuit room, wrestling with a blown fuse in the old wiring while that television crew overloaded every circuit in the building.",
+        "Your alibi conflicts with another statement. Explain.": "If someone says I wasn't there, they simply don't understand how long it takes to trace these ancient Victorian lines in the dark.",
+        "What are you hiding from me?": "I am hiding nothing from you save for the immense exhaustion of keeping this rotting grand hotel from collapsing on top of us all.",
+        "Who had the chance to do this?": "Any one of those modern intruders from the television crew could have slipped digitalis into his port, especially Chloe Bennett or Marcus Sterling who constantly bickered with him.",
+        "Tell me about your relationship with Arthur.": "Arthur Pendelton treated this historic hotel like a circus tent for his vulgar little television show, and he cared nothing for the dignified ghosts of our past.",
+        "Do you know anything about the clues we found?": "I know nothing of their modern forensic clues, but I do know that digitalis is far too sophisticated a poison for anyone who truly respects the traditional ways of Black Ridge."
+      }
+    },
+    "transcripts": {
+      "Dr. Evelyn Vance": [
+        {
+          "speaker": "Detective",
+          "text": "Where were you when Arthur died?"
+        },
+        {
+          "speaker": "Dr. Evelyn Vance",
+          "text": "I was entirely alone in the damp basement library cataloging genuine historical artifacts, exactly where a scholar of my standing belongs."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Your alibi conflicts with another statement. Explain."
+        },
+        {
+          "speaker": "Dr. Evelyn Vance",
+          "text": "If my alibi appears to conflict with someone else's incompetent timeline, that merely reflects their inability to observe accurate chronology."
+        },
+        {
+          "speaker": "Detective",
+          "text": "What are you hiding from me?"
+        },
+        {
+          "speaker": "Dr. Evelyn Vance",
+          "text": "I am hiding nothing whatsoever, aside from my profound disdain for baseless accusations directed at a historian of my caliber."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Who had the chance to do this?"
+        },
+        {
+          "speaker": "Dr. Evelyn Vance",
+          "text": "Marcus Sterling had ample opportunity to tamper with that freight elevator, considering his desperate financial state and constant bitterness toward the network."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Tell me about your relationship with Arthur."
+        },
+        {
+          "speaker": "Dr. Evelyn Vance",
+          "text": "Arthur Pendelton was an absolute charlatan who whored out genuine historical tragedies for cheap television ratings, and I despised him for it."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Do you know anything about the clues we found?"
+        },
+        {
+          "speaker": "Dr. Evelyn Vance",
+          "text": "I know nothing about your so-called clues, though I imagine Marcus or Chloe planted them just to drum up more sensationalist garbage."
+        }
+      ],
+      "Marcus Sterling": [
+        {
+          "speaker": "Detective",
+          "text": "Where were you when Arthur died?"
+        },
+        {
+          "speaker": "Marcus Sterling",
+          "text": "I was locked in the second-floor control room shouting at network executives over a terrible satellite feed when Arthur died."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Your alibi conflicts with another statement. Explain."
+        },
+        {
+          "speaker": "Marcus Sterling",
+          "text": "If someone says I wasn't in that control room, they are lying just to sabotage this production and ruin my career."
+        },
+        {
+          "speaker": "Detective",
+          "text": "What are you hiding from me?"
+        },
+        {
+          "speaker": "Marcus Sterling",
+          "text": "I am not hiding anything other than the crushing stress of keeping this network afloat while Arthur drained our entire budget."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Who had the chance to do this?"
+        },
+        {
+          "speaker": "Marcus Sterling",
+          "text": "Anyone on this miserable crew could have slipped digitalis into his port, but Chloe Bennett was practically foaming at the mouth with hatred for him."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Tell me about your relationship with Arthur."
+        },
+        {
+          "speaker": "Marcus Sterling",
+          "text": "Arthur was a selfish, arrogant liability, and I spent half my life playing damage control for his endless scandals just to keep our ratings alive."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Do you know anything about the clues we found?"
+        },
+        {
+          "speaker": "Marcus Sterling",
+          "text": "I don't know anything about your stupid clues, because I've been entirely focused on saving this network from financial ruin."
+        }
+      ],
+      "Chloe Bennett": [
+        {
+          "speaker": "Detective",
+          "text": "Where were you when Arthur died?"
+        },
+        {
+          "speaker": "Chloe Bennett",
+          "text": "I was rushing between the ground floor and the third-floor prop closet fetching gear during that exact time."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Your alibi conflicts with another statement. Explain."
+        },
+        {
+          "speaker": "Chloe Bennett",
+          "text": "If my alibi doesn't line up, it's only because I was running ragged all over this freezing hotel trying to keep Arthur's miserable production afloat."
+        },
+        {
+          "speaker": "Detective",
+          "text": "What are you hiding from me?"
+        },
+        {
+          "speaker": "Chloe Bennett",
+          "text": "I'm not hiding anything except for how close I am to having a nervous breakdown from working under that tyrant."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Who had the chance to do this?"
+        },
+        {
+          "speaker": "Chloe Bennett",
+          "text": "Any one of us could have slipped something into his glass given how many crew members and guests despised his arrogance."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Tell me about your relationship with Arthur."
+        },
+        {
+          "speaker": "Chloe Bennett",
+          "text": "Arthur was a verbally abusive monster who humiliated me daily, but that doesn't mean I wanted him dead."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Do you know anything about the clues we found?"
+        },
+        {
+          "speaker": "Chloe Bennett",
+          "text": "I don't know anything about any clues, but knowing Arthur, he probably staged them himself for the cameras."
+        }
+      ],
+      "Julian Vance": [
+        {
+          "speaker": "Detective",
+          "text": "Where were you when Arthur died?"
+        },
+        {
+          "speaker": "Julian Vance",
+          "text": "I was down in the ground floor circuit room, wrestling with a blown fuse in the old wiring while that television crew overloaded every circuit in the building."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Your alibi conflicts with another statement. Explain."
+        },
+        {
+          "speaker": "Julian Vance",
+          "text": "If someone says I wasn't there, they simply don't understand how long it takes to trace these ancient Victorian lines in the dark."
+        },
+        {
+          "speaker": "Detective",
+          "text": "What are you hiding from me?"
+        },
+        {
+          "speaker": "Julian Vance",
+          "text": "I am hiding nothing from you save for the immense exhaustion of keeping this rotting grand hotel from collapsing on top of us all."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Who had the chance to do this?"
+        },
+        {
+          "speaker": "Julian Vance",
+          "text": "Any one of those modern intruders from the television crew could have slipped digitalis into his port, especially Chloe Bennett or Marcus Sterling who constantly bickered with him."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Tell me about your relationship with Arthur."
+        },
+        {
+          "speaker": "Julian Vance",
+          "text": "Arthur Pendelton treated this historic hotel like a circus tent for his vulgar little television show, and he cared nothing for the dignified ghosts of our past."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Do you know anything about the clues we found?"
+        },
+        {
+          "speaker": "Julian Vance",
+          "text": "I know nothing of their modern forensic clues, but I do know that digitalis is far too sophisticated a poison for anyone who truly respects the traditional ways of Black Ridge."
+        }
+      ]
+    }
+  },
+  {
+    "theme": "Luxury cruise ship",
+    "case": {
+      "title": "Midnight at the Meridian",
+      "setting": "The Aurora Star, a transatlantic luxury cruise liner currently crossing the Atlantic Ocean",
+      "victim_name": "Julian Vance",
+      "victim_description": "An eccentric, self-made diamond tycoon and notoriously harsh art collector traveling in the Royal Suite",
+      "time_of_death": "Between 11:30 PM and midnight during the Captain's Gala",
+      "cause_of_death": "Poisoning by a rare botanical extract slipped into his vintage champagne",
+      "location_of_body": "Seated upright in his private, locked stateroom balcony chair, overlooking the dark ocean"
+    },
+    "suspects": [
+      {
+        "name": "Lady Clara Sterling",
+        "role": "Impoverished Aristocrat and former business partner",
+        "personality": "Proud, sharp-tongued, deeply in debt, and desperate to maintain appearances.",
+        "relationship_to_victim": "Former romantic interest and bitter debtor who sold him her family estate under duress.",
+        "secret": "She has been quietly smuggling stolen heirloom jewels out of Europe in her hat boxes to sell on the black market.",
+        "alibi": "Claimed she was playing high-stakes poker in the ship's casino from 11:00 PM until midnight.",
+        "is_killer": false,
+        "motive": "none"
+      },
+      {
+        "name": "Dr. Aris Thorne",
+        "role": "Ship's Resident Physician and botanist",
+        "personality": "Meticulous, soft-spoken, emotionally detached, and obsessed with rare flora.",
+        "relationship_to_victim": "Julian's personal physician on the voyage and supplier of specialized medicinal teas.",
+        "secret": "He has been prescribing and selling addictive prescription narcotics to wealthy passengers off the books.",
+        "alibi": "Claims he was asleep in his private cabin after finishing his rounds at 11:15 PM.",
+        "is_killer": false,
+        "motive": "none"
+      },
+      {
+        "name": "Gideon Vance",
+        "role": "Estranged Nephew and Corporate Heir",
+        "personality": "Ambitious, anxious, resentful, and heavily dependent on a lifestyle he cannot afford.",
+        "relationship_to_victim": "Only living blood relative and long-suffering punching bag.",
+        "secret": "He embezzled half a million dollars from Julian's charitable foundation to pay off dangerous loan sharks.",
+        "alibi": "Was attending the Captain's Gala in the main ballroom, but left for ten minutes around 11:45 PM to 'get some fresh air'.",
+        "is_killer": true,
+        "motive": "Julian recently discovered the embezzlement and planned to publicly disinherit him the following morning, cutting off his access to the family fortune."
+      },
+      {
+        "name": "Maya Lin",
+        "role": "Renowned Art Restorer and Curator",
+        "personality": "Observant, fiercely defensive, intensely passionate, and secretive.",
+        "relationship_to_victim": "Hired by Julian to authenticate and restore a stolen Renaissance painting.",
+        "secret": "She forged the restoration documents on a priceless painting to help a museum acquire it illegally.",
+        "alibi": "Claimed she was working late in the ship's art cargo hold cataloging crates until midnight.",
+        "is_killer": false,
+        "motive": "none"
+      }
+    ],
+    "clues": [
+      {
+        "clue": "An empty champagne flute on the balcony table containing traces of a rare botanical extract, alongside an uncorked bottle of vintage champagne bearing a doctor's prescription label on the neck.",
+        "points_to": "Dr. Aris Thorne",
+        "is_red_herring": true
+      },
+      {
+        "clue": "A discarded, high-stakes casino betting chip and a monogrammed lace handkerchief left near the balcony door, dropped by someone in a rush.",
+        "points_to": "Lady Clara Sterling",
+        "is_red_herring": true
+      },
+      {
+        "clue": "A torn piece of official stationery from Julian's desk found clutched in the victim's stiffened hand, displaying a handwritten bank routing number and the word 'EMBEZZLEMENT' scrawled in anger.",
+        "points_to": "Gideon Vance",
+        "is_red_herring": false
+      },
+      {
+        "clue": "A muddy footprint on the white-carpeted threshold of the private stateroom balcony, matching the exact brand and sole pattern of dress shoes worn exclusively by young male attendees of the Captain's Gala who stepped out onto the damp outer deck around 11:45 PM.",
+        "points_to": "Gideon Vance",
+        "is_red_herring": false
+      },
+      {
+        "clue": "A silver-plated monogrammed cufflink\u2014missing its matching pair\u2014wedged deeply between the slats of the balcony chair where the victim was seated, engraved with the initials 'G.V.'",
+        "points_to": "Gideon Vance",
+        "is_red_herring": false
+      }
+    ],
+    "qa": {
+      "Lady Clara Sterling": {
+        "Where were you when Julian died?": "I was quite visibly losing a rather small fortune at the high-stakes poker tables in the casino from eleven until midnight.",
+        "Your alibi conflicts with another statement. Explain.": "If someone claims I left the table, they are either terribly mistaken or simply envious of my stamina, as I never once abandoned my chips.",
+        "What are you hiding from me?": "I am hiding nothing whatsoever, unless one considers the private state of my dwindling bank accounts a crime.",
+        "Who had the chance to do this?": "Dr. Thorne had access with his medical bags, and Gideon Vance certainly had motive enough to want his wretched father out of the way.",
+        "Tell me about your relationship with Julian.": "Julian and I shared a complicated history of business and old romance, though he proved to be a ruthless monster when he forced me to sell my family estate.",
+        "Do you know anything about the clues we found?": "I know nothing of your dreary clues, though Maya Lin is always lurking about the corridors with her cameras, watching everyone."
+      },
+      "Dr. Aris Thorne": {
+        "Where were you when Julian died?": "I was fast asleep in my cabin, having finished my nightly medical rounds precisely at eleven-fifteen.",
+        "Your alibi conflicts with another statement. Explain.": "If someone claims otherwise, they are mistaken, as I took a sleeping draught and did not leave my quarters until morning.",
+        "What are you hiding from me?": "I have nothing to hide regarding Mr. Vance's murder, though a physician naturally values his patients' medical confidentiality.",
+        "Who had the chance to do this?": "Gideon Vance certainly stood to gain a substantial inheritance, and Maya Lin had motive enough given Julian's cruel treatment of her.",
+        "Tell me about your relationship with Julian.": "I served as his personal physician and occasionally brewed specialized botanical teas for his chronic ailments.",
+        "Do you know anything about the clues we found?": "If the clues involve rare plants, I can only state that many botanicals possess lethal properties when handled by the uninformed."
+      },
+      "Gideon Vance": {
+        "Where were you when Julian died?": "I was at the Captain's Gala in the main ballroom for most of the evening, rubbing shoulders with the ship's elite.",
+        "Your alibi conflicts with another statement. Explain.": "If someone claims I vanished, they are mistaken or outright lying, because I merely stepped out onto the promenade deck for ten short minutes around 11:45 to get some fresh air.",
+        "What are you hiding from me?": "I am not hiding anything from you, unless you consider my private financial anxieties and the constant humiliation Julian subjected me to as criminal offenses.",
+        "Who had the chance to do this?": "Julian made plenty of ruthless enemies in the diamond trade and the art world, so anyone on this ship could have slipped something into his champagne.",
+        "Tell me about your relationship with Julian.": "Julian was my uncle and the only blood I had left, even if he treated me like a punching bag and held my entire future over my head like a guillotine.",
+        "Do you know anything about the clues we found?": "I know nothing about any clues, but I certainly hope you find the real killer before the press turns this tragedy into a circus."
+      },
+      "Maya Lin": {
+        "Where were you when Julian died?": "I was working late in the ship's cargo hold cataloging crates until midnight, exactly where my duties require me.",
+        "Your alibi conflicts with another statement. Explain.": "If someone claims otherwise, they simply misunderstand the painstaking hours required to properly assess delicate Renaissance artifacts at sea.",
+        "What are you hiding from me?": "I am hiding nothing of consequence to this dreadful murder, merely the proprietary techniques I use to preserve priceless works of art.",
+        "Who had the chance to do this?": "Julian made countless enemies with his abrasive collecting habits, and both Gideon Vance and Lady Clara Sterling had ample motive and opportunity.",
+        "Tell me about your relationship with Julian.": "Julian hired me to authenticate and restore a stolen Renaissance painting, and while he was difficult, our professional arrangement was strictly business.",
+        "Do you know anything about the clues we found?": "I know nothing of your clues, but I do know that people are far too quick to cast suspicion on those of us who simply wish to protect art."
+      }
+    },
+    "transcripts": {
+      "Lady Clara Sterling": [
+        {
+          "speaker": "Detective",
+          "text": "Where were you when Julian died?"
+        },
+        {
+          "speaker": "Lady Clara Sterling",
+          "text": "I was quite visibly losing a rather small fortune at the high-stakes poker tables in the casino from eleven until midnight."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Your alibi conflicts with another statement. Explain."
+        },
+        {
+          "speaker": "Lady Clara Sterling",
+          "text": "If someone claims I left the table, they are either terribly mistaken or simply envious of my stamina, as I never once abandoned my chips."
+        },
+        {
+          "speaker": "Detective",
+          "text": "What are you hiding from me?"
+        },
+        {
+          "speaker": "Lady Clara Sterling",
+          "text": "I am hiding nothing whatsoever, unless one considers the private state of my dwindling bank accounts a crime."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Who had the chance to do this?"
+        },
+        {
+          "speaker": "Lady Clara Sterling",
+          "text": "Dr. Thorne had access with his medical bags, and Gideon Vance certainly had motive enough to want his wretched father out of the way."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Tell me about your relationship with Julian."
+        },
+        {
+          "speaker": "Lady Clara Sterling",
+          "text": "Julian and I shared a complicated history of business and old romance, though he proved to be a ruthless monster when he forced me to sell my family estate."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Do you know anything about the clues we found?"
+        },
+        {
+          "speaker": "Lady Clara Sterling",
+          "text": "I know nothing of your dreary clues, though Maya Lin is always lurking about the corridors with her cameras, watching everyone."
+        }
+      ],
+      "Dr. Aris Thorne": [
+        {
+          "speaker": "Detective",
+          "text": "Where were you when Julian died?"
+        },
+        {
+          "speaker": "Dr. Aris Thorne",
+          "text": "I was fast asleep in my cabin, having finished my nightly medical rounds precisely at eleven-fifteen."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Your alibi conflicts with another statement. Explain."
+        },
+        {
+          "speaker": "Dr. Aris Thorne",
+          "text": "If someone claims otherwise, they are mistaken, as I took a sleeping draught and did not leave my quarters until morning."
+        },
+        {
+          "speaker": "Detective",
+          "text": "What are you hiding from me?"
+        },
+        {
+          "speaker": "Dr. Aris Thorne",
+          "text": "I have nothing to hide regarding Mr. Vance's murder, though a physician naturally values his patients' medical confidentiality."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Who had the chance to do this?"
+        },
+        {
+          "speaker": "Dr. Aris Thorne",
+          "text": "Gideon Vance certainly stood to gain a substantial inheritance, and Maya Lin had motive enough given Julian's cruel treatment of her."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Tell me about your relationship with Julian."
+        },
+        {
+          "speaker": "Dr. Aris Thorne",
+          "text": "I served as his personal physician and occasionally brewed specialized botanical teas for his chronic ailments."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Do you know anything about the clues we found?"
+        },
+        {
+          "speaker": "Dr. Aris Thorne",
+          "text": "If the clues involve rare plants, I can only state that many botanicals possess lethal properties when handled by the uninformed."
+        }
+      ],
+      "Gideon Vance": [
+        {
+          "speaker": "Detective",
+          "text": "Where were you when Julian died?"
+        },
+        {
+          "speaker": "Gideon Vance",
+          "text": "I was at the Captain's Gala in the main ballroom for most of the evening, rubbing shoulders with the ship's elite."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Your alibi conflicts with another statement. Explain."
+        },
+        {
+          "speaker": "Gideon Vance",
+          "text": "If someone claims I vanished, they are mistaken or outright lying, because I merely stepped out onto the promenade deck for ten short minutes around 11:45 to get some fresh air."
+        },
+        {
+          "speaker": "Detective",
+          "text": "What are you hiding from me?"
+        },
+        {
+          "speaker": "Gideon Vance",
+          "text": "I am not hiding anything from you, unless you consider my private financial anxieties and the constant humiliation Julian subjected me to as criminal offenses."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Who had the chance to do this?"
+        },
+        {
+          "speaker": "Gideon Vance",
+          "text": "Julian made plenty of ruthless enemies in the diamond trade and the art world, so anyone on this ship could have slipped something into his champagne."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Tell me about your relationship with Julian."
+        },
+        {
+          "speaker": "Gideon Vance",
+          "text": "Julian was my uncle and the only blood I had left, even if he treated me like a punching bag and held my entire future over my head like a guillotine."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Do you know anything about the clues we found?"
+        },
+        {
+          "speaker": "Gideon Vance",
+          "text": "I know nothing about any clues, but I certainly hope you find the real killer before the press turns this tragedy into a circus."
+        }
+      ],
+      "Maya Lin": [
+        {
+          "speaker": "Detective",
+          "text": "Where were you when Julian died?"
+        },
+        {
+          "speaker": "Maya Lin",
+          "text": "I was working late in the ship's cargo hold cataloging crates until midnight, exactly where my duties require me."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Your alibi conflicts with another statement. Explain."
+        },
+        {
+          "speaker": "Maya Lin",
+          "text": "If someone claims otherwise, they simply misunderstand the painstaking hours required to properly assess delicate Renaissance artifacts at sea."
+        },
+        {
+          "speaker": "Detective",
+          "text": "What are you hiding from me?"
+        },
+        {
+          "speaker": "Maya Lin",
+          "text": "I am hiding nothing of consequence to this dreadful murder, merely the proprietary techniques I use to preserve priceless works of art."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Who had the chance to do this?"
+        },
+        {
+          "speaker": "Maya Lin",
+          "text": "Julian made countless enemies with his abrasive collecting habits, and both Gideon Vance and Lady Clara Sterling had ample motive and opportunity."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Tell me about your relationship with Julian."
+        },
+        {
+          "speaker": "Maya Lin",
+          "text": "Julian hired me to authenticate and restore a stolen Renaissance painting, and while he was difficult, our professional arrangement was strictly business."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Do you know anything about the clues we found?"
+        },
+        {
+          "speaker": "Maya Lin",
+          "text": "I know nothing of your clues, but I do know that people are far too quick to cast suspicion on those of us who simply wish to protect art."
+        }
+      ]
+    }
+  },
+  {
+    "theme": "Space station",
+    "case": {
+      "title": "Zero-G Alibi",
+      "setting": "Aethelgard Station, a private luxury research facility orbiting Neptune",
+      "victim_name": "Dr. Alistair Vance",
+      "victim_description": "Lead astrophysicist and creator of the station's revolutionary gravity-drive prototype, known for being fiercely competitive and hiding a secret past.",
+      "time_of_death": "04:15 Station Time, during the scheduled artificial gravity reset",
+      "cause_of_death": "Oxygen deprivation induced by remote override of the personal suit regulator",
+      "location_of_body": "The station's central zero-gravity observation atrium, floating near the grand viewport"
+    },
+    "suspects": [
+      {
+        "name": "Dr. Elena Rostova",
+        "role": "Senior Robotics Engineer",
+        "personality": "Pragmatic, high-strung, and fiercely protective of her intellectual property.",
+        "relationship_to_victim": "Professional rival and co-lead on the gravity-drive project.",
+        "secret": "She intentionally sabotaged a minor sensor array last month to hide a design flaw that could have caused a station-wide power surge.",
+        "alibi": "Claims she was running diagnostic tests on the secondary life-support terminal in Sector 4 during the gravity reset.",
+        "is_killer": false,
+        "motive": "none"
+      },
+      {
+        "name": "Julian Vance",
+        "role": "Station Operations Manager and Nephew of the Victim",
+        "personality": "Charismatic, heavily in debt, and prone to reckless gambling.",
+        "relationship_to_victim": "Estranged nephew who relied on Dr. Vance for financial bailouts.",
+        "secret": "Embezzled over $250,000 from the station's maintenance budget to pay off interplanetary loan sharks.",
+        "alibi": "Claims he was asleep in his private quarters, unable to leave because his magnetic boots were malfunctioning.",
+        "is_killer": false,
+        "motive": "none"
+      },
+      {
+        "name": "Dr. Marcus Thorne",
+        "role": "Quantum Physicist and Consultant",
+        "personality": "Calculating, quiet, and deeply envious of others' public recognition.",
+        "relationship_to_victim": "Long-term collaborator who secretly wrote the foundational mathematics for the gravity-drive that Dr. Vance took credit for.",
+        "secret": "Secretly downloading classified telemetry data to sell to a corporate competitor on Europa.",
+        "alibi": "In the zero-gravity atrium, floating near the inner observation ring, supposedly calibrating the stellar drift cameras.",
+        "is_killer": true,
+        "motive": "Dr. Vance was planning to present the gravity-drive to the Interplanetary Patent Board the following morning, which would have permanently exposed Marcus's stolen intellectual property and ruined his career."
+      },
+      {
+        "name": "Lyra Sterling",
+        "role": "Head of Station Security",
+        "personality": "Observant, cynical, and strictly rule-bound.",
+        "relationship_to_victim": "Enforcer who frequently cleaned up Dr. Vance's regulatory infractions.",
+        "secret": "Running an unauthorized black-market ring trading prescription stimulants to the night-shift crew.",
+        "alibi": "Conducting a routine physical patrol of the lower cargo bays, locked behind biometric security doors.",
+        "is_killer": false,
+        "motive": "none"
+      }
+    ],
+    "clues": [
+      {
+        "clue": "A discarded data-pad found wedged behind the stellar drift cameras in the zero-gravity atrium, containing an active wireless script that accessed the victim's suit regulator override logs.",
+        "points_to": "Dr. Marcus Thorne",
+        "is_red_herring": false
+      },
+      {
+        "clue": "Traces of a specialized, high-grade optical lubricant unique to the stellar drift camera calibration tools smeared on the exterior manual release valve of the victim's suit.",
+        "points_to": "Dr. Marcus Thorne",
+        "is_red_herring": false
+      },
+      {
+        "clue": "An unsubmitted draft of a mathematical patent paper left open on the atrium's public terminal, angrily detailing how Dr. Vance stole the foundational equations of the gravity-drive.",
+        "points_to": "Dr. Marcus Thorne",
+        "is_red_herring": false
+      },
+      {
+        "clue": "A burnt-out microchip from a sensor array discovered in the Sector 4 secondary life-support terminal, showing signs of deliberate physical tampering.",
+        "points_to": "Dr. Elena Rostova",
+        "is_red_herring": true
+      },
+      {
+        "clue": "A torn slip of paper from an interplanetary gambling syndicate found crumpled in the victim's waste bin, demanding an immediate $250,000 repayment or else.",
+        "points_to": "Julian Vance",
+        "is_red_herring": true
+      }
+    ],
+    "qa": {
+      "Dr. Elena Rostova": {
+        "Where were you when Dr. died?": "I was running mandatory diagnostic tests on the secondary life-support terminal in Sector 4 when the reset happened.",
+        "Your alibi conflicts with another statement. Explain.": "My diagnostic logs on the terminal might show a brief idle period, but that was just a standard glitch in the hardware.",
+        "What are you hiding from me?": "I am not hiding anything relevant to Alistair's murder, unless you count the proprietary schematics of my robotics work that I prefer to keep safe from competitors.",
+        "Who had the chance to do this?": "Anyone with station-wide override codes could have accessed Alistair's suit regulator, and Dr. Marcus Thorne certainly had both the access and a bitter enough grudge to do it.",
+        "Tell me about your relationship with Dr..": "Alistair and I were professional rivals sharing a lab, which meant constant friction over who deserved the credit for the gravity-drive prototype.",
+        "Do you know anything about the clues we found?": "I don't know anything about your physical clues, but I suggest you look closer at Julian Vance and his reckless handling of station security protocols."
+      },
+      "Julian Vance": {
+        "Where were you when Dr. died?": "I was locked tight in my quarters asleep because my magnetic boots were completely fried during the reset.",
+        "Your alibi conflicts with another statement. Explain.": "If someone says I was roaming the halls, they are lying through their teeth to pin this on me.",
+        "What are you hiding from me?": "I am hiding nothing except the normal stress of keeping this floating tin can from falling apart, detective.",
+        "Who had the chance to do this?": "Anyone with override codes like Dr. Rostova or Lyra Sterling could have tampered with that suit.",
+        "Tell me about your relationship with Dr..": "Uncle Alistair and I had our financial disagreements, but he was still family and my primary benefactor.",
+        "Do you know anything about the clues we found?": "I do not know anything about any clues, and honestly, I would rather focus on keeping the station operational."
+      },
+      "Dr. Marcus Thorne": {
+        "Where were you when Dr. died?": "I was floating near the inner observation ring in the zero-gravity atrium, precisely where my duties calibrating the stellar drift cameras required me to be.",
+        "Your alibi conflicts with another statement. Explain.": "My instruments and sensor logs corroborate my exact position, so any conflicting statements from others simply stem from poor observation during the gravity transition.",
+        "What are you hiding from me?": "I am hiding nothing whatsoever, detective, unless you consider the proprietary data for my own ongoing quantum fluctuations to be suspicious.",
+        "Who had the chance to do this?": "Anyone with access to the station's central network could have manipulated the suit regulators during the confusion of the zero-gravity reset.",
+        "Tell me about your relationship with Dr..": "Alistair and I had a long, albeit occasionally strained, collaborative history working on the theoretical framework of this facility.",
+        "Do you know anything about the clues we found?": "I know nothing of the clues you mention, but true science relies on verifiable data, not speculative interpretations."
+      },
+      "Lyra Sterling": {
+        "Where were you when Dr. died?": "I was conducting my routine physical patrol of the lower cargo bays, locked firmly behind biometric security doors.",
+        "Your alibi conflicts with another statement. Explain.": "If my timing doesn't match someone else's story, they can take it up with the station's automated logging system.",
+        "What are you hiding from me?": "I have nothing to hide regarding Dr. Vance's murder, and my patrol logs speak for themselves.",
+        "Who had the chance to do this?": "Anyone with station override clearance could have accessed Vance's suit regulator, including Dr. Rostova, Julian Vance, or Dr. Thorne.",
+        "Tell me about your relationship with Dr..": "My relationship with Dr. Vance was strictly professional, mostly consisting of me writing up his endless safety violations.",
+        "Do you know anything about the clues we found?": "I don't know anything about the clues, but whoever killed him knew the station's systems inside and out."
+      }
+    },
+    "transcripts": {
+      "Dr. Elena Rostova": [
+        {
+          "speaker": "Detective",
+          "text": "Where were you when Dr. died?"
+        },
+        {
+          "speaker": "Dr. Elena Rostova",
+          "text": "I was running mandatory diagnostic tests on the secondary life-support terminal in Sector 4 when the reset happened."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Your alibi conflicts with another statement. Explain."
+        },
+        {
+          "speaker": "Dr. Elena Rostova",
+          "text": "My diagnostic logs on the terminal might show a brief idle period, but that was just a standard glitch in the hardware."
+        },
+        {
+          "speaker": "Detective",
+          "text": "What are you hiding from me?"
+        },
+        {
+          "speaker": "Dr. Elena Rostova",
+          "text": "I am not hiding anything relevant to Alistair's murder, unless you count the proprietary schematics of my robotics work that I prefer to keep safe from competitors."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Who had the chance to do this?"
+        },
+        {
+          "speaker": "Dr. Elena Rostova",
+          "text": "Anyone with station-wide override codes could have accessed Alistair's suit regulator, and Dr. Marcus Thorne certainly had both the access and a bitter enough grudge to do it."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Tell me about your relationship with Dr.."
+        },
+        {
+          "speaker": "Dr. Elena Rostova",
+          "text": "Alistair and I were professional rivals sharing a lab, which meant constant friction over who deserved the credit for the gravity-drive prototype."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Do you know anything about the clues we found?"
+        },
+        {
+          "speaker": "Dr. Elena Rostova",
+          "text": "I don't know anything about your physical clues, but I suggest you look closer at Julian Vance and his reckless handling of station security protocols."
+        }
+      ],
+      "Julian Vance": [
+        {
+          "speaker": "Detective",
+          "text": "Where were you when Dr. died?"
+        },
+        {
+          "speaker": "Julian Vance",
+          "text": "I was locked tight in my quarters asleep because my magnetic boots were completely fried during the reset."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Your alibi conflicts with another statement. Explain."
+        },
+        {
+          "speaker": "Julian Vance",
+          "text": "If someone says I was roaming the halls, they are lying through their teeth to pin this on me."
+        },
+        {
+          "speaker": "Detective",
+          "text": "What are you hiding from me?"
+        },
+        {
+          "speaker": "Julian Vance",
+          "text": "I am hiding nothing except the normal stress of keeping this floating tin can from falling apart, detective."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Who had the chance to do this?"
+        },
+        {
+          "speaker": "Julian Vance",
+          "text": "Anyone with override codes like Dr. Rostova or Lyra Sterling could have tampered with that suit."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Tell me about your relationship with Dr.."
+        },
+        {
+          "speaker": "Julian Vance",
+          "text": "Uncle Alistair and I had our financial disagreements, but he was still family and my primary benefactor."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Do you know anything about the clues we found?"
+        },
+        {
+          "speaker": "Julian Vance",
+          "text": "I do not know anything about any clues, and honestly, I would rather focus on keeping the station operational."
+        }
+      ],
+      "Dr. Marcus Thorne": [
+        {
+          "speaker": "Detective",
+          "text": "Where were you when Dr. died?"
+        },
+        {
+          "speaker": "Dr. Marcus Thorne",
+          "text": "I was floating near the inner observation ring in the zero-gravity atrium, precisely where my duties calibrating the stellar drift cameras required me to be."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Your alibi conflicts with another statement. Explain."
+        },
+        {
+          "speaker": "Dr. Marcus Thorne",
+          "text": "My instruments and sensor logs corroborate my exact position, so any conflicting statements from others simply stem from poor observation during the gravity transition."
+        },
+        {
+          "speaker": "Detective",
+          "text": "What are you hiding from me?"
+        },
+        {
+          "speaker": "Dr. Marcus Thorne",
+          "text": "I am hiding nothing whatsoever, detective, unless you consider the proprietary data for my own ongoing quantum fluctuations to be suspicious."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Who had the chance to do this?"
+        },
+        {
+          "speaker": "Dr. Marcus Thorne",
+          "text": "Anyone with access to the station's central network could have manipulated the suit regulators during the confusion of the zero-gravity reset."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Tell me about your relationship with Dr.."
+        },
+        {
+          "speaker": "Dr. Marcus Thorne",
+          "text": "Alistair and I had a long, albeit occasionally strained, collaborative history working on the theoretical framework of this facility."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Do you know anything about the clues we found?"
+        },
+        {
+          "speaker": "Dr. Marcus Thorne",
+          "text": "I know nothing of the clues you mention, but true science relies on verifiable data, not speculative interpretations."
+        }
+      ],
+      "Lyra Sterling": [
+        {
+          "speaker": "Detective",
+          "text": "Where were you when Dr. died?"
+        },
+        {
+          "speaker": "Lyra Sterling",
+          "text": "I was conducting my routine physical patrol of the lower cargo bays, locked firmly behind biometric security doors."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Your alibi conflicts with another statement. Explain."
+        },
+        {
+          "speaker": "Lyra Sterling",
+          "text": "If my timing doesn't match someone else's story, they can take it up with the station's automated logging system."
+        },
+        {
+          "speaker": "Detective",
+          "text": "What are you hiding from me?"
+        },
+        {
+          "speaker": "Lyra Sterling",
+          "text": "I have nothing to hide regarding Dr. Vance's murder, and my patrol logs speak for themselves."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Who had the chance to do this?"
+        },
+        {
+          "speaker": "Lyra Sterling",
+          "text": "Anyone with station override clearance could have accessed Vance's suit regulator, including Dr. Rostova, Julian Vance, or Dr. Thorne."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Tell me about your relationship with Dr.."
+        },
+        {
+          "speaker": "Lyra Sterling",
+          "text": "My relationship with Dr. Vance was strictly professional, mostly consisting of me writing up his endless safety violations."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Do you know anything about the clues we found?"
+        },
+        {
+          "speaker": "Lyra Sterling",
+          "text": "I don't know anything about the clues, but whoever killed him knew the station's systems inside and out."
+        }
+      ]
+    }
+  },
+  {
+    "theme": "School reunion",
+    "case": {
+      "title": "Last Call at Blackwood High",
+      "setting": "The grand ballroom of the historic Oakhaven Hotel during the twenty-year reunion for the Blackwood High Class of 2004.",
+      "victim_name": "Julian Vance",
+      "victim_description": "A charismatic and controversial tech entrepreneur who funded the reunion just to flaunt his success, unaware of the deep grudges harbored by his former classmates.",
+      "time_of_death": "10:15 PM, exactly during the blackout caused by the severe thunderstorm outside.",
+      "cause_of_death": "Blunt force trauma.",
+      "location_of_body": "Slumped over the dais behind the podium, partially concealed by the heavy velvet stage curtains."
+    },
+    "suspects": [
+      {
+        "name": "Beatrice Thorne",
+        "role": "Lead Software Architect",
+        "personality": "Analytical, introverted, highly observant, and intensely proud of her independent open-source projects.",
+        "relationship_to_victim": "Former college business partner who was forced out of the startup they founded together.",
+        "secret": "She illegally leaked Julian's proprietary source code to a competitor a month ago.",
+        "alibi": "Claims she was standing by the dessert table in the far corner of the ballroom talking to the hotel manager when the lights went out.",
+        "is_killer": true,
+        "motive": "Julian systematically cheated her out of millions in equity and destroyed her reputation in the tech industry, leaving her financially ruined until she sought bloody retribution."
+      },
+      {
+        "name": "Marcus Holloway",
+        "role": "High School History Teacher and Track Coach",
+        "personality": "Earnest, stressed, nostalgic, and fiercely protective of his students.",
+        "relationship_to_victim": "Former high school best friend who borrowed heavily from Marcus and never repaid the debt.",
+        "secret": "He has been embezzling funds from the Blackwood High athletic booster club to pay off personal gambling debts.",
+        "alibi": "Was helping the catering staff mop up spilled champagne in the hallway just outside the ballroom doors.",
+        "is_killer": false,
+        "motive": "none"
+      },
+      {
+        "name": "Chloe Sterling",
+        "role": "Investigative Journalist",
+        "personality": "Ambitious, cynical, sharp-tongued, and relentlessly probing.",
+        "relationship_to_victim": "Ex-fianc\u00e9e whom Julian publicly humiliated and dumped via a televised interview right before their wedding.",
+        "secret": "She broke into Julian's hotel suite earlier that evening to steal confidential documents for an upcoming expos\u00e9.",
+        "alibi": "Was hiding in the women's restroom fixing her torn dress during the entire duration of the blackout.",
+        "is_killer": false,
+        "motive": "none"
+      },
+      {
+        "name": "Vincent 'Vinny' Rossi",
+        "role": "Luxury Real Estate Developer",
+        "personality": "Flashy, insecure, aggressive, and obsessed with outward status symbols.",
+        "relationship_to_victim": "Childhood rival whose real estate firm Julian recently drove into bankruptcy out of sheer spite.",
+        "secret": "He is currently laundering money for an offshore syndicate through his failing real estate shell companies.",
+        "alibi": "Was smoking a cigar on the outdoor veranda, sheltered from the rain by the overhanging awning, talking loudly on his cell phone.",
+        "is_killer": false,
+        "motive": "none"
+      }
+    ],
+    "clues": [
+      {
+        "clue": "An open-source developer's mechanical keyboard switch and a specialized keycap puller, frequently used for customizing portable coding rigs, are found wedged beneath the base of the podium where Julian's body was slumped.",
+        "points_to": "Beatrice Thorne",
+        "is_red_herring": false
+      },
+      {
+        "clue": "The heavy velvet stage curtain near the dais has a faint streak of conductive thermal paste smeared on it, a substance commonly used in high-end CPU installations.",
+        "points_to": "Beatrice Thorne",
+        "is_red_herring": false
+      },
+      {
+        "clue": "Footprints near the dessert table in the far corner match Beatrice's unique, sensible footwear, but show a distinct pivot mark and mud splatter indicating someone sprinted toward the dark stage and back during the blackout.",
+        "points_to": "Beatrice Thorne",
+        "is_red_herring": false
+      },
+      {
+        "clue": "A gold-plated monogrammed money clip containing a thick roll of cash and an unpaid betting slip from an underground bookie is dropped right beside the podium, matching the items carried by a desperate gambler.",
+        "points_to": "Marcus Holloway",
+        "is_red_herring": true
+      },
+      {
+        "clue": "A discarded velvet jewelry box bearing the logo of Julian's luxury hotel suite is hidden behind a potted fern near the women's restroom, containing a set of master keys and stolen financial statements.",
+        "points_to": "Chloe Sterling",
+        "is_red_herring": true
+      }
+    ],
+    "qa": {
+      "Beatrice Thorne": {
+        "Where were you when Julian died?": "I was standing right by the dessert table in the far corner of the ballroom, speaking directly with the hotel manager the moment the power failed.",
+        "Your alibi conflicts with another statement. Explain.": "If someone claims otherwise, they are either mistaken or intentionally trying to cast suspicion on me, because I never left that corner during the blackout.",
+        "What are you hiding from me?": "I am not hiding anything whatsoever, unless you consider maintaining my personal privacy after years of unwarranted harassment to be a crime.",
+        "Who had the chance to do this?": "Anyone in this room could have slipped behind that stage during the chaos of the blackout, given how much resentment Julian managed to cultivate over the years.",
+        "Tell me about your relationship with Julian.": "Julian and I were former college business partners, though our professional relationship dissolved long ago after he took control of the company we founded.",
+        "Do you know anything about the clues we found?": "I know nothing about whatever clues you have found, and quite frankly, I have no interest in chasing baseless speculations."
+      },
+      "Marcus Holloway": {
+        "Where were you when Julian died?": "I was right out in the hallway helping the catering staff mop up spilled champagne when the lights went out.",
+        "Your alibi conflicts with another statement. Explain.": "If someone says I wasn't there, they're mistaken, because I spent those entire ten minutes working with the crew near the ballroom doors.",
+        "What are you hiding from me?": "I'm just stressed about the future of our track program and the heavy financial pressure we've been under lately.",
+        "Who had the chance to do this?": "Anyone who watched Julian rub his wealth in our faces tonight had the chance, especially Vinny Rossi, who looked ready to snap after Julian ruined his restaurant.",
+        "Tell me about your relationship with Julian.": "Julian and I used to be inseparable best friends back in high school, though things got complicated over the years after he borrowed money from me and never paid it back.",
+        "Do you know anything about the clues we found?": "I don't know anything about any clues, Detective; I've just been trying to survive this reunion without losing my mind."
+      },
+      "Chloe Sterling": {
+        "Where were you when Julian died?": "I was locked in the women's restroom fixing a disastrous tear in my dress the entire time the lights were out.",
+        "Your alibi conflicts with another statement. Explain.": "If someone claims they saw me elsewhere during the blackout, they are lying through their teeth to frame me.",
+        "What are you hiding from me?": "I am hiding the fact that dealing with Julian's toxic ghost is exhausting, but I certainly didn't murder him.",
+        "Who had the chance to do this?": "Marcus Holloway has been bitter about Julian stealing his startup ideas for years, and he definitely had the opportunity.",
+        "Tell me about your relationship with Julian.": "Julian was a narcissistic fraud who publicly humiliated me on television, but writing a scathing expos\u00e9 was my only revenge.",
+        "Do you know anything about the clues we found?": "I don't know anything about your clues, but you should be looking closely at Vincent Rossi and his shady gambling debts."
+      },
+      "Vincent 'Vinny' Rossi": {
+        "Where were you when Julian died?": "I was right out on the veranda smoking a six-hundred-dollar Cuban cigar and yelling at my investors on the phone, so don't even try to pin this murder on me, Detective.",
+        "Your alibi conflicts with another statement. Explain.": "If someone says they didn't see me out there, they're probably just jealous of my custom cashmere suit and trying to ruin my reputation.",
+        "What are you hiding from me?": "I'm not hiding a damn thing except for the fact that my latest luxury development is going to double its projected valuation by next quarter, which is none of your business.",
+        "Who had the chance to do this?": "If you want a real suspect, ask Beatrice Thorne about how Julian ruined her little historical preservation dreams, or check what Marcus Holloway was doing with his hands all night.",
+        "Tell me about your relationship with Julian.": "Julian and I went way back, but let's just say his tech empire was peaking while my high-end properties were taking temporary, totally manageable hits.",
+        "Do you know anything about the clues we found?": "I don't know anything about any clues, and honestly, you should be looking at Chloe Sterling instead of wasting my extremely valuable time."
+      }
+    },
+    "transcripts": {
+      "Beatrice Thorne": [
+        {
+          "speaker": "Detective",
+          "text": "Where were you when Julian died?"
+        },
+        {
+          "speaker": "Beatrice Thorne",
+          "text": "I was standing right by the dessert table in the far corner of the ballroom, speaking directly with the hotel manager the moment the power failed."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Your alibi conflicts with another statement. Explain."
+        },
+        {
+          "speaker": "Beatrice Thorne",
+          "text": "If someone claims otherwise, they are either mistaken or intentionally trying to cast suspicion on me, because I never left that corner during the blackout."
+        },
+        {
+          "speaker": "Detective",
+          "text": "What are you hiding from me?"
+        },
+        {
+          "speaker": "Beatrice Thorne",
+          "text": "I am not hiding anything whatsoever, unless you consider maintaining my personal privacy after years of unwarranted harassment to be a crime."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Who had the chance to do this?"
+        },
+        {
+          "speaker": "Beatrice Thorne",
+          "text": "Anyone in this room could have slipped behind that stage during the chaos of the blackout, given how much resentment Julian managed to cultivate over the years."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Tell me about your relationship with Julian."
+        },
+        {
+          "speaker": "Beatrice Thorne",
+          "text": "Julian and I were former college business partners, though our professional relationship dissolved long ago after he took control of the company we founded."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Do you know anything about the clues we found?"
+        },
+        {
+          "speaker": "Beatrice Thorne",
+          "text": "I know nothing about whatever clues you have found, and quite frankly, I have no interest in chasing baseless speculations."
+        }
+      ],
+      "Marcus Holloway": [
+        {
+          "speaker": "Detective",
+          "text": "Where were you when Julian died?"
+        },
+        {
+          "speaker": "Marcus Holloway",
+          "text": "I was right out in the hallway helping the catering staff mop up spilled champagne when the lights went out."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Your alibi conflicts with another statement. Explain."
+        },
+        {
+          "speaker": "Marcus Holloway",
+          "text": "If someone says I wasn't there, they're mistaken, because I spent those entire ten minutes working with the crew near the ballroom doors."
+        },
+        {
+          "speaker": "Detective",
+          "text": "What are you hiding from me?"
+        },
+        {
+          "speaker": "Marcus Holloway",
+          "text": "I'm just stressed about the future of our track program and the heavy financial pressure we've been under lately."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Who had the chance to do this?"
+        },
+        {
+          "speaker": "Marcus Holloway",
+          "text": "Anyone who watched Julian rub his wealth in our faces tonight had the chance, especially Vinny Rossi, who looked ready to snap after Julian ruined his restaurant."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Tell me about your relationship with Julian."
+        },
+        {
+          "speaker": "Marcus Holloway",
+          "text": "Julian and I used to be inseparable best friends back in high school, though things got complicated over the years after he borrowed money from me and never paid it back."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Do you know anything about the clues we found?"
+        },
+        {
+          "speaker": "Marcus Holloway",
+          "text": "I don't know anything about any clues, Detective; I've just been trying to survive this reunion without losing my mind."
+        }
+      ],
+      "Chloe Sterling": [
+        {
+          "speaker": "Detective",
+          "text": "Where were you when Julian died?"
+        },
+        {
+          "speaker": "Chloe Sterling",
+          "text": "I was locked in the women's restroom fixing a disastrous tear in my dress the entire time the lights were out."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Your alibi conflicts with another statement. Explain."
+        },
+        {
+          "speaker": "Chloe Sterling",
+          "text": "If someone claims they saw me elsewhere during the blackout, they are lying through their teeth to frame me."
+        },
+        {
+          "speaker": "Detective",
+          "text": "What are you hiding from me?"
+        },
+        {
+          "speaker": "Chloe Sterling",
+          "text": "I am hiding the fact that dealing with Julian's toxic ghost is exhausting, but I certainly didn't murder him."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Who had the chance to do this?"
+        },
+        {
+          "speaker": "Chloe Sterling",
+          "text": "Marcus Holloway has been bitter about Julian stealing his startup ideas for years, and he definitely had the opportunity."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Tell me about your relationship with Julian."
+        },
+        {
+          "speaker": "Chloe Sterling",
+          "text": "Julian was a narcissistic fraud who publicly humiliated me on television, but writing a scathing expos\u00e9 was my only revenge."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Do you know anything about the clues we found?"
+        },
+        {
+          "speaker": "Chloe Sterling",
+          "text": "I don't know anything about your clues, but you should be looking closely at Vincent Rossi and his shady gambling debts."
+        }
+      ],
+      "Vincent 'Vinny' Rossi": [
+        {
+          "speaker": "Detective",
+          "text": "Where were you when Julian died?"
+        },
+        {
+          "speaker": "Vincent 'Vinny' Rossi",
+          "text": "I was right out on the veranda smoking a six-hundred-dollar Cuban cigar and yelling at my investors on the phone, so don't even try to pin this murder on me, Detective."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Your alibi conflicts with another statement. Explain."
+        },
+        {
+          "speaker": "Vincent 'Vinny' Rossi",
+          "text": "If someone says they didn't see me out there, they're probably just jealous of my custom cashmere suit and trying to ruin my reputation."
+        },
+        {
+          "speaker": "Detective",
+          "text": "What are you hiding from me?"
+        },
+        {
+          "speaker": "Vincent 'Vinny' Rossi",
+          "text": "I'm not hiding a damn thing except for the fact that my latest luxury development is going to double its projected valuation by next quarter, which is none of your business."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Who had the chance to do this?"
+        },
+        {
+          "speaker": "Vincent 'Vinny' Rossi",
+          "text": "If you want a real suspect, ask Beatrice Thorne about how Julian ruined her little historical preservation dreams, or check what Marcus Holloway was doing with his hands all night."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Tell me about your relationship with Julian."
+        },
+        {
+          "speaker": "Vincent 'Vinny' Rossi",
+          "text": "Julian and I went way back, but let's just say his tech empire was peaking while my high-end properties were taking temporary, totally manageable hits."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Do you know anything about the clues we found?"
+        },
+        {
+          "speaker": "Vincent 'Vinny' Rossi",
+          "text": "I don't know anything about any clues, and honestly, you should be looking at Chloe Sterling instead of wasting my extremely valuable time."
+        }
+      ]
+    }
+  },
+  {
+    "theme": "Night train",
+    "case": {
+      "title": "Midnight on the Orion Express",
+      "setting": "A luxury vintage sleeper train cutting through the snow-covered mountains between Prague and Vienna.",
+      "victim_name": "Julian Vance",
+      "victim_description": "A notoriously ruthless antique dealer and collector of high-end horology, traveling alone in a private compartment.",
+      "time_of_death": "1:15 AM",
+      "cause_of_death": "Concealed neurotoxin administered via a poisoned glass of vintage port.",
+      "location_of_body": "Seated upright in the velvet armchair of Compartment 4B, still clutching a rare pocket watch."
+    },
+    "suspects": [
+      {
+        "name": "Clara Dupont",
+        "role": "The Disgraced Horologist",
+        "personality": "Meticulous, defensive, and fiercely passionate about antique timepieces.",
+        "relationship_to_victim": "A former business associate whose career was ruined by Vance.",
+        "secret": "She is smuggling a stolen 18th-century Breguet watch across the border in her luggage.",
+        "alibi": "Claimed to be in the dining car alone, nursing a cup of tea until 1:30 AM.",
+        "is_killer": false,
+        "motive": "none"
+      },
+      {
+        "name": "Victor Sterling",
+        "role": "The Rival Dealer",
+        "personality": "Arrogant, charming, and deeply in debt.",
+        "relationship_to_victim": "A fierce market rival who lost a major Swiss estate auction to Vance.",
+        "secret": "He used forged papers to secure a massive bank loan to fund his upcoming auction bids.",
+        "alibi": "Was playing high-stakes poker in the smoking lounge with the train conductor from midnight to 2:00 AM.",
+        "is_killer": false,
+        "motive": "none"
+      },
+      {
+        "name": "Elena Vance",
+        "role": "The Estranged Wife",
+        "personality": "Cold, observant, and calculating.",
+        "relationship_to_victim": "Legally married to Julian, though they had been separated for years.",
+        "secret": "She was secretly meeting a lover in Vienna and planned to drain Vance's joint accounts the next morning.",
+        "alibi": "Stayed inside her private compartment (Car 5) reading a novel, with the door bolted from the inside.",
+        "is_killer": false,
+        "motive": "none"
+      },
+      {
+        "name": "Marcus Thorne",
+        "role": "The Private Secretary",
+        "personality": "Subdued, overworked, and silently resentful.",
+        "relationship_to_victim": "Vance's long-suffering assistant who managed his schedule and private cellar.",
+        "secret": "He has been siphoning small amounts of money from Vance's petty cash accounts for months to pay for his mother's medical treatments.",
+        "alibi": "Claimed he was asleep in his tiny staff quarters at the back of the carriage.",
+        "is_killer": true,
+        "motive": "Julian Vance discovered Marcus's embezzlement of the petty cash and threatened to ruin his life and send him to prison by morning."
+      }
+    ],
+    "clues": [
+      {
+        "clue": "An empty crystal port decanter left on the small service tray in the corridor, bearing fingerprints belonging strictly to the private secretary, who handled Julian Vance's nightly refreshments.",
+        "points_to": "Marcus Thorne",
+        "is_red_herring": false
+      },
+      {
+        "clue": "A torn piece of staff stationery tucked beneath the victim's armchair, featuring handwritten notes detailing the combination to Julian Vance's private wine cellar where the rare vintage port was stored.",
+        "points_to": "Marcus Thorne",
+        "is_red_herring": false
+      },
+      {
+        "clue": "A ledger in the secretary's quarters showing a sudden, desperate balance discrepancy in petty cash, matching the exact financial threat Julian Vance was known to make against dishonest employees.",
+        "points_to": "Marcus Thorne",
+        "is_red_herring": false
+      },
+      {
+        "clue": "A set of specialized horological tools left on the small table in Compartment 4B, which superficially suggests tampering with the rare pocket watch but actually belongs to the disgraced horologist.",
+        "points_to": "Clara Dupont",
+        "is_red_herring": true
+      },
+      {
+        "clue": "A monogrammed silk handkerchief dropped near the exit of Compartment 4B, soaked in a high-end men's cologne exclusively worn by the victim's fierce market rival.",
+        "points_to": "Victor Sterling",
+        "is_red_herring": true
+      }
+    ],
+    "qa": {
+      "Clara Dupont": {
+        "Where were you when Julian died?": "I was sitting entirely alone in the dining car nursing a lukewarm cup of tea until well past his time of death.",
+        "Your alibi conflicts with another statement. Explain.": "If someone claims otherwise, they are terribly mistaken or lying, because I never left that dining car all evening.",
+        "What are you hiding from me?": "I am hiding nothing whatsoever, aside from the standard professional privacy any master horologist maintains regarding her private clients.",
+        "Who had the chance to do this?": "Anyone with a grudge and access to his compartment had the chance, and Julian Vance made enemies out of nearly everyone he ever did business with, including Victor Sterling and Marcus Thorne.",
+        "Tell me about your relationship with Julian.": "Julian Vance was a ruthless blackguard who systematically destroyed my reputation and my livelihood over a disputed timepiece transaction.",
+        "Do you know anything about the clues we found?": "I know nothing of your clues, though I can tell you that Julian was obsessed with acquiring rare movements by any illicit means necessary."
+      },
+      "Victor Sterling": {
+        "Where were you when Julian died?": "I was locked in a fierce, high-stakes poker game in the smoking lounge from midnight straight through to two in the morning, with the train conductor as my primary witness.",
+        "Your alibi conflicts with another statement. Explain.": "If the conductor's memory is slipping, that is hardly my fault, but I assure you my chips were on the table the entire night.",
+        "What are you hiding from me?": "I am hiding nothing of consequence, detective, unless you consider the usual financial pressures of the antiquities trade to be a crime.",
+        "Who had the chance to do this?": "Marcus Thorne certainly held enough professional bitterness toward Julian to do it, or perhaps Elena wanted her inheritance a bit early.",
+        "Tell me about your relationship with Julian.": "Julian Vance and I were fierce competitors in the horology market, and while he humiliated me at that recent Swiss estate auction, murder is entirely outside my playbook.",
+        "Do you know anything about the clues we found?": "Clues or no clues, I deal in rare timepieces, not poisons, so you are looking in completely the wrong compartment."
+      },
+      "Elena Vance": {
+        "Where were you when Julian died?": "I was inside my private compartment in Car 5, reading a novel with the door bolted securely from the inside.",
+        "Your alibi conflicts with another statement. Explain.": "If someone claims otherwise, they are terribly mistaken or lying to shift the focus away from themselves.",
+        "What are you hiding from me?": "I am hiding nothing of consequence, unless maintaining a quiet, dignified distance from a dead man is now considered a crime.",
+        "Who had the chance to do this?": "Anyone with access to the dining car could have slipped something into his glass, such as Victor Sterling, who has always played a dangerous game.",
+        "Tell me about your relationship with Julian.": "Julian and I were legally married but lived entirely separate lives, bound only by paperwork and a mutual lack of affection.",
+        "Do you know anything about the clues we found?": "I know nothing of his final hours or his pathetic little trinkets, so do not look at me for answers."
+      },
+      "Marcus Thorne": {
+        "Where were you when Julian died?": "I was asleep in my tiny staff quarters at the back of the carriage, completely exhausted from managing his endless schedule.",
+        "Your alibi conflicts with another statement. Explain.": "If someone claims otherwise, they are mistaken or trying to deflect suspicion away from themselves.",
+        "What are you hiding from me?": "I am hiding nothing, detective, unless taking a few moments of desperately needed rest qualifies as a crime.",
+        "Who had the chance to do this?": "Anyone on this train could have walked down the corridor, given how frequently guests and staff moved about last night.",
+        "Tell me about your relationship with Julian.": "It was a strictly professional arrangement where I handled his appointments and curated his private cellar, though he was certainly a demanding employer.",
+        "Do you know anything about the clues we found?": "I know nothing about any clues, as my duties strictly involved his paperwork and travel arrangements, not whatever objects he collected."
+      }
+    },
+    "transcripts": {
+      "Clara Dupont": [
+        {
+          "speaker": "Detective",
+          "text": "Where were you when Julian died?"
+        },
+        {
+          "speaker": "Clara Dupont",
+          "text": "I was sitting entirely alone in the dining car nursing a lukewarm cup of tea until well past his time of death."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Your alibi conflicts with another statement. Explain."
+        },
+        {
+          "speaker": "Clara Dupont",
+          "text": "If someone claims otherwise, they are terribly mistaken or lying, because I never left that dining car all evening."
+        },
+        {
+          "speaker": "Detective",
+          "text": "What are you hiding from me?"
+        },
+        {
+          "speaker": "Clara Dupont",
+          "text": "I am hiding nothing whatsoever, aside from the standard professional privacy any master horologist maintains regarding her private clients."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Who had the chance to do this?"
+        },
+        {
+          "speaker": "Clara Dupont",
+          "text": "Anyone with a grudge and access to his compartment had the chance, and Julian Vance made enemies out of nearly everyone he ever did business with, including Victor Sterling and Marcus Thorne."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Tell me about your relationship with Julian."
+        },
+        {
+          "speaker": "Clara Dupont",
+          "text": "Julian Vance was a ruthless blackguard who systematically destroyed my reputation and my livelihood over a disputed timepiece transaction."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Do you know anything about the clues we found?"
+        },
+        {
+          "speaker": "Clara Dupont",
+          "text": "I know nothing of your clues, though I can tell you that Julian was obsessed with acquiring rare movements by any illicit means necessary."
+        }
+      ],
+      "Victor Sterling": [
+        {
+          "speaker": "Detective",
+          "text": "Where were you when Julian died?"
+        },
+        {
+          "speaker": "Victor Sterling",
+          "text": "I was locked in a fierce, high-stakes poker game in the smoking lounge from midnight straight through to two in the morning, with the train conductor as my primary witness."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Your alibi conflicts with another statement. Explain."
+        },
+        {
+          "speaker": "Victor Sterling",
+          "text": "If the conductor's memory is slipping, that is hardly my fault, but I assure you my chips were on the table the entire night."
+        },
+        {
+          "speaker": "Detective",
+          "text": "What are you hiding from me?"
+        },
+        {
+          "speaker": "Victor Sterling",
+          "text": "I am hiding nothing of consequence, detective, unless you consider the usual financial pressures of the antiquities trade to be a crime."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Who had the chance to do this?"
+        },
+        {
+          "speaker": "Victor Sterling",
+          "text": "Marcus Thorne certainly held enough professional bitterness toward Julian to do it, or perhaps Elena wanted her inheritance a bit early."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Tell me about your relationship with Julian."
+        },
+        {
+          "speaker": "Victor Sterling",
+          "text": "Julian Vance and I were fierce competitors in the horology market, and while he humiliated me at that recent Swiss estate auction, murder is entirely outside my playbook."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Do you know anything about the clues we found?"
+        },
+        {
+          "speaker": "Victor Sterling",
+          "text": "Clues or no clues, I deal in rare timepieces, not poisons, so you are looking in completely the wrong compartment."
+        }
+      ],
+      "Elena Vance": [
+        {
+          "speaker": "Detective",
+          "text": "Where were you when Julian died?"
+        },
+        {
+          "speaker": "Elena Vance",
+          "text": "I was inside my private compartment in Car 5, reading a novel with the door bolted securely from the inside."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Your alibi conflicts with another statement. Explain."
+        },
+        {
+          "speaker": "Elena Vance",
+          "text": "If someone claims otherwise, they are terribly mistaken or lying to shift the focus away from themselves."
+        },
+        {
+          "speaker": "Detective",
+          "text": "What are you hiding from me?"
+        },
+        {
+          "speaker": "Elena Vance",
+          "text": "I am hiding nothing of consequence, unless maintaining a quiet, dignified distance from a dead man is now considered a crime."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Who had the chance to do this?"
+        },
+        {
+          "speaker": "Elena Vance",
+          "text": "Anyone with access to the dining car could have slipped something into his glass, such as Victor Sterling, who has always played a dangerous game."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Tell me about your relationship with Julian."
+        },
+        {
+          "speaker": "Elena Vance",
+          "text": "Julian and I were legally married but lived entirely separate lives, bound only by paperwork and a mutual lack of affection."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Do you know anything about the clues we found?"
+        },
+        {
+          "speaker": "Elena Vance",
+          "text": "I know nothing of his final hours or his pathetic little trinkets, so do not look at me for answers."
+        }
+      ],
+      "Marcus Thorne": [
+        {
+          "speaker": "Detective",
+          "text": "Where were you when Julian died?"
+        },
+        {
+          "speaker": "Marcus Thorne",
+          "text": "I was asleep in my tiny staff quarters at the back of the carriage, completely exhausted from managing his endless schedule."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Your alibi conflicts with another statement. Explain."
+        },
+        {
+          "speaker": "Marcus Thorne",
+          "text": "If someone claims otherwise, they are mistaken or trying to deflect suspicion away from themselves."
+        },
+        {
+          "speaker": "Detective",
+          "text": "What are you hiding from me?"
+        },
+        {
+          "speaker": "Marcus Thorne",
+          "text": "I am hiding nothing, detective, unless taking a few moments of desperately needed rest qualifies as a crime."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Who had the chance to do this?"
+        },
+        {
+          "speaker": "Marcus Thorne",
+          "text": "Anyone on this train could have walked down the corridor, given how frequently guests and staff moved about last night."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Tell me about your relationship with Julian."
+        },
+        {
+          "speaker": "Marcus Thorne",
+          "text": "It was a strictly professional arrangement where I handled his appointments and curated his private cellar, though he was certainly a demanding employer."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Do you know anything about the clues we found?"
+        },
+        {
+          "speaker": "Marcus Thorne",
+          "text": "I know nothing about any clues, as my duties strictly involved his paperwork and travel arrangements, not whatever objects he collected."
+        }
+      ]
+    }
+  },
+  {
+    "theme": "Film studio",
+    "case": {
+      "title": "The Final Cut",
+      "setting": "Silver Screen Studios, Soundstage 4, Hollywood, California",
+      "victim_name": "Julian Vance",
+      "victim_description": "An eccentric, aging auteur director known for his grand cinematic visions and notoriously demanding temperament on set.",
+      "time_of_death": "Midnight, during the wrap party for his latest sci-fi blockbuster",
+      "cause_of_death": "Asphyxiation by heavy velvet stage curtain rigging",
+      "location_of_body": "Suspended above the miniature cityscape set on Stage 4, staged to look like a dramatic falling star in his own production"
+    },
+    "suspects": [
+      {
+        "name": "Clara Sterling",
+        "role": "Lead Actress",
+        "personality": "Arrogant, dramatic, and intensely insecure about her aging appearance on screen.",
+        "relationship_to_victim": "Primary star of the film, frequently berated and publicly humiliated by Vance.",
+        "secret": "She has been using a double for all of her action sequences and demanding her contract be altered to cover up a botched cosmetic procedure.",
+        "alibi": "Claimed she was in her private trailer taking migraine medication from 11:30 PM to 12:30 AM.",
+        "is_killer": false,
+        "motive": "none"
+      },
+      {
+        "name": "Marcus Thorne",
+        "role": "Director of Photography",
+        "personality": "Grumpy, obsessive about lighting, and chronically sleep-deprived.",
+        "relationship_to_victim": "Creative rival; Vance constantly took credit for Marcus's innovative camera techniques.",
+        "secret": "He secretly stole high-end studio camera lenses to sell on the black market to pay off massive gambling debts.",
+        "alibi": "Was smoking a cigar by the loading docks outside the soundstage alone from 11:45 PM to 12:15 AM.",
+        "is_killer": false,
+        "motive": "none"
+      },
+      {
+        "name": "Evelyn Reed",
+        "role": "Head Producer",
+        "personality": "Calculating, fiercely ambitious, and obsessed with corporate bottom lines.",
+        "relationship_to_victim": "Financial partner who clashed with Vance over the film's catastrophic budget overruns.",
+        "secret": "Embezzled $200,000 from the production budget to fund her secret divorce proceedings.",
+        "alibi": "Was in the executive trailer on a conference call with overseas investors from 11:30 PM until past midnight.",
+        "is_killer": true,
+        "motive": "Vance was about to publicly expose her financial embezzlement at the wrap party and shutter the studio, ruining her career."
+      },
+      {
+        "name": "Leo Vance",
+        "role": "Boom Operator / Nephew",
+        "personality": "Resentful, quiet, and constantly overshadowed by his famous uncle.",
+        "relationship_to_victim": "Nephew who was subjected to relentless nepotistic abuse and low wages.",
+        "secret": "Plagiarized his uncle's old unproduced script and sold it to a rival studio under a pseudonym.",
+        "alibi": "Was helping the catering crew pack up leftover food in the green room from 11:50 PM to 12:15 AM.",
+        "is_killer": false,
+        "motive": "none"
+      }
+    ],
+    "clues": [
+      {
+        "clue": "An overseas conference call log on the desk in the executive trailer shows the line was muted and inactive for a 45-minute window matching the time of death, despite Evelyn Reed's claims.",
+        "points_to": "Evelyn Reed",
+        "is_red_herring": false
+      },
+      {
+        "clue": "A torn contract rider found in a nearby trash can detailing demands to cover up a botched cosmetic procedure, matching Clara Sterling's handwriting.",
+        "points_to": "Clara Sterling",
+        "is_red_herring": true
+      },
+      {
+        "clue": "A notebook dropped near the rigging controls containing financial notes calculating the exact $200,000 budget discrepancy, written in Evelyn Reed's signature style.",
+        "points_to": "Evelyn Reed",
+        "is_red_herring": false
+      },
+      {
+        "clue": "A stolen high-end camera lens pawn ticket hidden in the battery compartment of a sound cart, belonging to Marcus Thorne.",
+        "points_to": "Marcus Thorne",
+        "is_red_herring": true
+      },
+      {
+        "clue": "A high-end corporate fountain pen, exclusively used and engraved for studio executives like Evelyn Reed, wedged into the manual winch brake of the velvet curtain rigging.",
+        "points_to": "Evelyn Reed",
+        "is_red_herring": false
+      }
+    ],
+    "qa": {
+      "Clara Sterling": {
+        "Where were you when Julian died?": "I was locked away in my private trailer suffering from a blinding migraine between eleven-thirty and twelve-thirty, exactly where a leading lady of my stature belongs.",
+        "Your alibi conflicts with another statement. Explain.": "If someone claims they saw me elsewhere, they are utterly and maliciously lying to ruin my reputation on the studio lot.",
+        "What are you hiding from me?": "I am hiding nothing, detective, unless you consider the private torment of a grueling shooting schedule and a debilitating migraine to be some sort of scandalous secret.",
+        "Who had the chance to do this?": "Marcus Thorne certainly had the motive and the temperament, considering how viciously Julian screamed at him during yesterday's dailies.",
+        "Tell me about your relationship with Julian.": "Julian and I shared a passionate, genius-level artistic synergy, even if his tyrannical methods on set tested my boundless patience.",
+        "Do you know anything about the clues we found?": "I know nothing about any clues, but I suggest you look closer at Leo Vance and his bitter resentment toward his father's cinematic legacy."
+      },
+      "Marcus Thorne": {
+        "Where were you when Julian died?": "I was outside by the loading docks smoking a cigar by myself from eleven-forty-five to twelve-fifteen, freezing my tail off thanks to Julian's miserable schedules.",
+        "Your alibi conflicts with another statement. Explain.": "I don't care what anyone else says, I was standing right by those trucks in the dark inhaling tobacco and wishing I was anywhere else on earth.",
+        "What are you hiding from me?": "I am not hiding a damn thing other than the fact that I haven't slept in three days, and if that's a crime in this town, half the crew belongs in a cell.",
+        "Who had the chance to do this?": "Anyone on this exhausted, underpaid crew had the chance, especially Leo after the way Julian humiliated him during the dailies.",
+        "Tell me about your relationship with Julian.": "Julian was an egomaniacal tyrant who couldn't frame a shot to save his life and spent decades stealing my camera techniques for his own overrated reel.",
+        "Do you know anything about the clues we found?": "I don't know anything about your clues, I only care about exposure, shutter speeds, and getting away from this cursed soundstage."
+      },
+      "Evelyn Reed": {
+        "Where were you when Julian died?": "I was locked in my executive trailer on a crucial conference call with our overseas investors from eleven-thirty until past midnight.",
+        "Your alibi conflicts with another statement. Explain.": "Whoever claims otherwise is either mistaken or trying to deflect from their own suspicious behavior on this wretched lot.",
+        "What are you hiding from me?": "I am hiding nothing, detective, unless you consider protecting Silver Screen Studios' bottom line from constant sabotage a crime.",
+        "Who had the chance to do this?": "Half this crew had motive given how terribly Julian treated everyone, but Marcus Thorne was always bitterly fighting with him over creative control.",
+        "Tell me about your relationship with Julian.": "Julian and I were strictly business partners trying to salvage a massive cinematic investment, despite his catastrophic and reckless budget overruns.",
+        "Do you know anything about the clues we found?": "I know nothing about any clues, as my sole focus has always been keeping this studio solvent and our films profitable."
+      },
+      "Leo Vance": {
+        "Where were you when Julian died?": "I was helping the catering crew pack up leftover food in the green room between eleven-fifty and twelve-fifteen.",
+        "Your alibi conflicts with another statement. Explain.": "I don't know who said otherwise, but I was definitely in the green room dealing with the leftover trays.",
+        "What are you hiding from me?": "I am not hiding anything from you, I just want to get away from these awful memories of this place.",
+        "Who had the chance to do this?": "Marcus Thorne and Julian were always screaming at each other over the budget, so he certainly had the chance.",
+        "Tell me about your relationship with Julian.": "Working for him meant endless abuse on set and pennies for wages, just because we shared blood.",
+        "Do you know anything about the clues we found?": "I don't know anything about any clues, I just hold the boom mic and try to stay out of the way."
+      }
+    },
+    "transcripts": {
+      "Clara Sterling": [
+        {
+          "speaker": "Detective",
+          "text": "Where were you when Julian died?"
+        },
+        {
+          "speaker": "Clara Sterling",
+          "text": "I was locked away in my private trailer suffering from a blinding migraine between eleven-thirty and twelve-thirty, exactly where a leading lady of my stature belongs."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Your alibi conflicts with another statement. Explain."
+        },
+        {
+          "speaker": "Clara Sterling",
+          "text": "If someone claims they saw me elsewhere, they are utterly and maliciously lying to ruin my reputation on the studio lot."
+        },
+        {
+          "speaker": "Detective",
+          "text": "What are you hiding from me?"
+        },
+        {
+          "speaker": "Clara Sterling",
+          "text": "I am hiding nothing, detective, unless you consider the private torment of a grueling shooting schedule and a debilitating migraine to be some sort of scandalous secret."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Who had the chance to do this?"
+        },
+        {
+          "speaker": "Clara Sterling",
+          "text": "Marcus Thorne certainly had the motive and the temperament, considering how viciously Julian screamed at him during yesterday's dailies."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Tell me about your relationship with Julian."
+        },
+        {
+          "speaker": "Clara Sterling",
+          "text": "Julian and I shared a passionate, genius-level artistic synergy, even if his tyrannical methods on set tested my boundless patience."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Do you know anything about the clues we found?"
+        },
+        {
+          "speaker": "Clara Sterling",
+          "text": "I know nothing about any clues, but I suggest you look closer at Leo Vance and his bitter resentment toward his father's cinematic legacy."
+        }
+      ],
+      "Marcus Thorne": [
+        {
+          "speaker": "Detective",
+          "text": "Where were you when Julian died?"
+        },
+        {
+          "speaker": "Marcus Thorne",
+          "text": "I was outside by the loading docks smoking a cigar by myself from eleven-forty-five to twelve-fifteen, freezing my tail off thanks to Julian's miserable schedules."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Your alibi conflicts with another statement. Explain."
+        },
+        {
+          "speaker": "Marcus Thorne",
+          "text": "I don't care what anyone else says, I was standing right by those trucks in the dark inhaling tobacco and wishing I was anywhere else on earth."
+        },
+        {
+          "speaker": "Detective",
+          "text": "What are you hiding from me?"
+        },
+        {
+          "speaker": "Marcus Thorne",
+          "text": "I am not hiding a damn thing other than the fact that I haven't slept in three days, and if that's a crime in this town, half the crew belongs in a cell."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Who had the chance to do this?"
+        },
+        {
+          "speaker": "Marcus Thorne",
+          "text": "Anyone on this exhausted, underpaid crew had the chance, especially Leo after the way Julian humiliated him during the dailies."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Tell me about your relationship with Julian."
+        },
+        {
+          "speaker": "Marcus Thorne",
+          "text": "Julian was an egomaniacal tyrant who couldn't frame a shot to save his life and spent decades stealing my camera techniques for his own overrated reel."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Do you know anything about the clues we found?"
+        },
+        {
+          "speaker": "Marcus Thorne",
+          "text": "I don't know anything about your clues, I only care about exposure, shutter speeds, and getting away from this cursed soundstage."
+        }
+      ],
+      "Evelyn Reed": [
+        {
+          "speaker": "Detective",
+          "text": "Where were you when Julian died?"
+        },
+        {
+          "speaker": "Evelyn Reed",
+          "text": "I was locked in my executive trailer on a crucial conference call with our overseas investors from eleven-thirty until past midnight."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Your alibi conflicts with another statement. Explain."
+        },
+        {
+          "speaker": "Evelyn Reed",
+          "text": "Whoever claims otherwise is either mistaken or trying to deflect from their own suspicious behavior on this wretched lot."
+        },
+        {
+          "speaker": "Detective",
+          "text": "What are you hiding from me?"
+        },
+        {
+          "speaker": "Evelyn Reed",
+          "text": "I am hiding nothing, detective, unless you consider protecting Silver Screen Studios' bottom line from constant sabotage a crime."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Who had the chance to do this?"
+        },
+        {
+          "speaker": "Evelyn Reed",
+          "text": "Half this crew had motive given how terribly Julian treated everyone, but Marcus Thorne was always bitterly fighting with him over creative control."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Tell me about your relationship with Julian."
+        },
+        {
+          "speaker": "Evelyn Reed",
+          "text": "Julian and I were strictly business partners trying to salvage a massive cinematic investment, despite his catastrophic and reckless budget overruns."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Do you know anything about the clues we found?"
+        },
+        {
+          "speaker": "Evelyn Reed",
+          "text": "I know nothing about any clues, as my sole focus has always been keeping this studio solvent and our films profitable."
+        }
+      ],
+      "Leo Vance": [
+        {
+          "speaker": "Detective",
+          "text": "Where were you when Julian died?"
+        },
+        {
+          "speaker": "Leo Vance",
+          "text": "I was helping the catering crew pack up leftover food in the green room between eleven-fifty and twelve-fifteen."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Your alibi conflicts with another statement. Explain."
+        },
+        {
+          "speaker": "Leo Vance",
+          "text": "I don't know who said otherwise, but I was definitely in the green room dealing with the leftover trays."
+        },
+        {
+          "speaker": "Detective",
+          "text": "What are you hiding from me?"
+        },
+        {
+          "speaker": "Leo Vance",
+          "text": "I am not hiding anything from you, I just want to get away from these awful memories of this place."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Who had the chance to do this?"
+        },
+        {
+          "speaker": "Leo Vance",
+          "text": "Marcus Thorne and Julian were always screaming at each other over the budget, so he certainly had the chance."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Tell me about your relationship with Julian."
+        },
+        {
+          "speaker": "Leo Vance",
+          "text": "Working for him meant endless abuse on set and pennies for wages, just because we shared blood."
+        },
+        {
+          "speaker": "Detective",
+          "text": "Do you know anything about the clues we found?"
+        },
+        {
+          "speaker": "Leo Vance",
+          "text": "I don't know anything about any clues, I just hold the boom mic and try to stay out of the way."
+        }
+      ]
+    }
+  }
+]
